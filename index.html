@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09051b">
+  <meta name="description" content="You're invited to a galaxy-themed birthday celebration on December 19, 2026.">
+  <title>You're Invited · Galaxy Dream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#f7f1ff;--muted:#c8b8e8;--lav:#c6a1ff;--pink:#f0a9e8;--gold:#ffe2a7}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#09051b;color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+    #stars{position:fixed;inset:0;z-index:-2;width:100%;height:100%;pointer-events:none}
+    .nebula{position:fixed;inset:-20%;z-index:-3;pointer-events:none;background:radial-gradient(ellipse at 20% 20%,#59318b66,transparent 35%),radial-gradient(ellipse at 80% 35%,#1d68a655,transparent 33%),radial-gradient(ellipse at 55% 85%,#a13f9b44,transparent 38%),#09051b;filter:saturate(1.2)}
+    .shooting{position:fixed;top:12%;left:-20%;width:180px;height:2px;background:linear-gradient(90deg,transparent,#fff,#b99cff,transparent);transform:rotate(-23deg);opacity:0;z-index:-1;animation:shoot 8s linear infinite}
+    @keyframes shoot{0%,65%{opacity:0;transform:translate(0,0) rotate(-23deg)}68%{opacity:1}78%{opacity:0;transform:translate(130vw,45vh) rotate(-23deg)}100%{opacity:0}}
+    .topbar{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,5vw,56px);background:#09051b88;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+    .brand{letter-spacing:.22em;text-transform:uppercase;font-size:.7rem;color:#e8d6ff}
+    .music-pill{border:1px solid #d9c3ff66;background:#ffffff10;color:#fff;border-radius:999px;padding:9px 14px;font:600 .78rem "DM Sans";cursor:pointer}
+    main{width:min(1040px,calc(100% - 32px));margin:auto}
+    section{padding:94px 0;position:relative}
+    .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding-top:110px}
+    .eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.7rem;color:var(--gold)}
+    h1,h2,.serif{font-family:"Playfair Display",serif}
+    h1{font-size:clamp(3.4rem,11vw,7.8rem);line-height:.96;margin:22px 0 18px;font-weight:600;text-shadow:0 0 35px #ad7bff55}
+    .gradient{background:linear-gradient(110deg,#fff 10%,#d8baff 45%,#ffcae9 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .sub{color:var(--muted);font-size:clamp(.95rem,2.5vw,1.12rem);max-width:560px;margin:0 auto;line-height:1.8}
+    .planet{width:clamp(110px,23vw,190px);aspect-ratio:1;border-radius:50%;margin:32px auto 24px;position:relative;background:radial-gradient(circle at 32% 28%,#ffe4ff,#b27cff 22%,#543c99 52%,#171640 76%);box-shadow:inset -20px -18px 35px #080519,0 0 65px #a36cff88}
+    .planet:before{content:"";position:absolute;width:155%;height:25%;border:5px solid #e9d0ffb0;border-left-color:#fff1;border-right-color:#fff8;border-radius:50%;left:-27%;top:40%;transform:rotate(-18deg);filter:drop-shadow(0 0 8px #dcbaff)}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid #e0c4ff88;background:linear-gradient(120deg,#9d6de8,#bd70b9);color:white;text-decoration:none;font-weight:700;padding:14px 23px;border-radius:999px;box-shadow:0 8px 35px #8c58cf55;cursor:pointer;transition:.25s}
+    .cta:hover{transform:translateY(-3px);box-shadow:0 12px 44px #a66dfb88}
+    .count-wrap{margin:32px auto 0;max-width:650px}
+    .count-label{color:#d9c9f5;letter-spacing:.18em;text-transform:uppercase;font-size:.7rem;margin-bottom:14px}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+    .timebox{padding:16px 6px;background:#ffffff0c;border:1px solid #d7bbff2d;border-radius:17px;backdrop-filter:blur(10px)}
+    .timebox strong{display:block;font-size:clamp(1.5rem,5vw,2.7rem);font-weight:600;font-family:"Playfair Display";color:#fff}
+    .timebox span{font-size:.65rem;color:#cbb9eb;letter-spacing:.15em;text-transform:uppercase}
+    .section-title{text-align:center;font-size:clamp(2.2rem,6vw,3.7rem);margin:0 0 12px}
+    .section-intro{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 34px;line-height:1.8}
+    .glass{background:linear-gradient(135deg,#ffffff12,#ffffff05);border:1px solid #e0c9ff30;box-shadow:0 18px 70px #0004;backdrop-filter:blur(18px);border-radius:26px}
+    .invite{padding:clamp(24px,5vw,48px);text-align:center;max-width:760px;margin:auto;position:relative;overflow:hidden}
+    .invite:before{content:"✦";position:absolute;top:20px;left:24px;color:#e9caff;font-size:1.2rem}.invite:after{content:"✦";position:absolute;bottom:20px;right:24px;color:#e9caff}
+    .invite h2{font-size:clamp(2rem,6vw,3.3rem);margin:10px 0;color:#f5dcff}
+    .details{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+    .detail{padding:18px 10px;background:#160f31a8;border-radius:18px;border:1px solid #e0c9ff22}
+    .detail .icon{font-size:1.35rem;display:block;margin-bottom:9px}
+    .detail b{display:block;font-size:.82rem;margin-bottom:5px}
+    .detail small{color:var(--muted);font-size:.76rem;line-height:1.5}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .photo{border:1px solid #e8cfff44;padding:7px;border-radius:22px;background:#ffffff0e;overflow:hidden;cursor:pointer;transition:transform .3s,box-shadow .3s}
+    .photo:hover{transform:translateY(-7px) rotate(-1deg);box-shadow:0 15px 45px #9a68d955}
+    .photo img{display:block;width:100%;height:clamp(210px,38vw,390px);object-fit:cover;border-radius:16px}
+    .photo:nth-child(2){transform:translateY(22px)}.photo:nth-child(2):hover{transform:translateY(12px) rotate(1deg)}
+    .photo figcaption{text-align:center;color:#d9c5f3;font-size:.75rem;padding:10px 0 4px}
+    .surprises{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .surprise{min-height:190px;padding:22px;text-align:center;cursor:pointer;color:var(--ink);font:inherit;transition:.25s}
+    .surprise:hover{transform:translateY(-5px);border-color:#d9b7ff88}
+    .surprise .big{font-size:2.3rem;display:block;margin-bottom:12px}
+    .surprise b{display:block;margin-bottom:7px}
+    .surprise small{color:var(--muted);line-height:1.6}
+    .surprise-content{display:none;margin:14px auto 0;padding:20px;max-width:690px;line-height:1.8;color:#f2e7ff;text-align:center}
+    .surprise-content.show{display:block;animation:fade .4s ease}
+    @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .rsvp{max-width:650px;margin:auto;padding:30px;text-align:center}
+    .rsvp-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 10px}
+    .rsvp button{min-width:155px}
+    .rsvp-message{min-height:28px;color:#ffe0aa;font-weight:600}
+    footer{text-align:center;color:#9e8cbf;padding:30px 16px 50px;font-size:.75rem;letter-spacing:.08em}
+    .modal{position:fixed;inset:0;background:#050311eF;z-index:30;display:none;place-items:center;padding:18px}
+    .modal.open{display:grid}.modal-card{max-width:620px;width:100%;padding:34px;text-align:center;position:relative}
+    .modal-card h2{font-size:2.4rem;margin:6px 0 12px}.modal-card p{color:var(--muted);line-height:1.8}
+    .close{position:absolute;right:14px;top:12px;border:0;background:none;color:#fff;font-size:1.5rem;cursor:pointer}
+    .confetti{position:fixed;z-index:25;top:-20px;width:8px;height:13px;pointer-events:none;animation:fall linear forwards}
+    @keyframes fall{to{transform:translateY(110vh) rotate(760deg);opacity:.2}}
+    .music-note{position:fixed;right:16px;bottom:16px;z-index:12;border:1px solid #e1c8ff55;background:#160d2bde;color:#fff;border-radius:999px;padding:11px 15px;display:flex;align-items:center;gap:9px;font-size:.76rem;backdrop-filter:blur(12px)}
+    .equalizer{display:flex;gap:2px;height:15px;align-items:center}.equalizer i{width:3px;background:#e5bbff;border-radius:4px;height:5px;animation:eq .7s ease-in-out infinite alternate}.equalizer i:nth-child(2){animation-delay:.2s}.equalizer i:nth-child(3){animation-delay:.4s}
+    @keyframes eq{to{height:15px}}
+    @media(max-width:680px){section{padding:72px 0}.details{grid-template-columns:1fr}.detail{display:flex;align-items:center;text-align:left;gap:14px;padding:13px 16px}.detail .icon{margin:0}.gallery{gap:8px}.photo{padding:4px;border-radius:16px}.photo img{height:clamp(155px,52vw,250px);border-radius:12px}.photo figcaption{font-size:.62rem}.surprises{grid-template-columns:1fr}.surprise{min-height:140px}.photo:nth-child(2){transform:none}.topbar{padding:12px 15px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="nebula"></div><div class="shooting"></div><canvas id="stars"></canvas>
+  <header class="topbar"><div class="brand">✦ Galaxy Dream · Birthday</div><button class="music-pill" id="musicToggle">♫ Music: Attempting…</button></header>
+  <audio id="song" src="assets/birthday-song.mp3" preload="auto" loop></audio>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">A little celebration among the stars</div>
+        <div class="planet" aria-hidden="true"></div>
+        <h1><span class="gradient">You're Invited</span></h1>
+        <p class="sub">One special day. A whole universe of memories. Come celebrate my birthday with me!</p>
+        <div class="count-wrap">
+          <div class="count-label">The celebration begins in</div>
+          <div class="countdown" id="countdown">
+            <div class="timebox"><strong id="days">--</strong><span>Days</span></div>
+            <div class="timebox"><strong id="hours">--</strong><span>Hours</span></div>
+            <div class="timebox"><strong id="minutes">--</strong><span>Minutes</span></div>
+            <div class="timebox"><strong id="seconds">--</strong><span>Seconds</span></div>
+          </div>
+        </div>
+        <div style="margin-top:28px"><a class="cta" href="#invitation">Explore Invitation <span>↓</span></a></div>
+      </div>
+    </section>
+    <section id="invitation">
+      <h2 class="section-title">A date with the stars</h2>
+      <p class="section-intro">Save the date and join me for a morning filled with fun, laughter, and unforgettable moments.</p>
+      <div class="invite glass">
+        <div class="eyebrow">You're warmly invited to</div>
+        <h2>My Birthday Celebration</h2>
+        <p class="sub">Let's make this day shine a little brighter. It wouldn't be the same without you!</p>
+        <div class="details">
+          <div class="detail"><span class="icon">📅</span><div><b>Saturday · December 19</b><small>2026</small></div></div>
+          <div class="detail"><span class="icon">⏰</span><div><b>7:00 in the morning</b><small>Be there on time!</small></div></div>
+          <div class="detail"><span class="icon">📍</span><div><b>Court of District 2</b><small>Gamu, Isabela</small></div></div>
+        </div>
+        <p class="serif" style="font-size:1.25rem;color:#f4d5ff">“Your presence is the best gift.”</p>
+        <button class="cta" id="addCalendar">＋ Add to calendar</button>
+      </div>
+    </section>
+    <section id="memories">
+      <h2 class="section-title">A few snapshots of me</h2>
+      <p class="section-intro">A little photo corner from the birthday star. Tap a photo to see it up close.</p>
+      <div class="gallery">
+        <figure class="photo" data-photo="assets/photo-1.jpg"><img src="assets/photo-1.jpg" alt="Birthday celebrant photo one"><figcaption>Birthday mode ✦</figcaption></figure>
+        <figure class="photo" data-photo="assets/photo-2.jpg"><img src="assets/photo-2.jpg" alt="Birthday celebrant photo two"><figcaption>Just being me ☾</figcaption></figure>
+        <figure class="photo" data-photo="assets/photo-3.jpg"><img src="assets/photo-3.jpg" alt="Birthday celebrant photo three"><figcaption>See you there ✧</figcaption></figure>
+      </div>
+    </section>
+    <section id="surprises">
+      <h2 class="section-title">Little cosmic surprises</h2>
+      <p class="section-intro">There are a few things hidden in this universe. Choose a star to reveal something!</p>
+      <div class="surprises">
+        <button class="surprise glass" data-surprise="message"><span class="big">💌</span><b>A little message</b><small>Open a note from the celebrant</small></button>
+        <button class="surprise glass" data-surprise="fortune"><span class="big">🔮</span><b>Cosmic fortune</b><small>Discover your birthday-day vibe</small></button>
+        <button class="surprise glass" data-surprise="confetti"><span class="big">🎉</span><b>Make it sparkle</b><small>Release a shower of stars</small></button>
+      </div>
+      <div class="surprise-content glass" id="surpriseContent" aria-live="polite"></div>
+    </section>
+    <section id="rsvp">
+      <h2 class="section-title">Will you be there?</h2>
+      <p class="section-intro">Let me know if you can join the celebration. Your answer will be prepared for you to share.</p>
+      <div class="rsvp glass">
+        <div class="eyebrow">One tap RSVP</div>
+        <h2 class="serif" style="font-size:2rem;margin:12px 0">Save me a spot in your day?</h2>
+        <div class="rsvp-actions"><button class="cta" data-rsvp="Yes, I'll be there!">Yes, I'll be there! ✨</button><button class="cta" style="background:#ffffff12" data-rsvp="Sorry, I can't make it.">Can't make it</button></div>
+        <div class="rsvp-message" id="rsvpMessage"></div>
+        <small style="color:var(--muted)">This opens your device's share option with your RSVP message.</small>
+      </div>
+    </section>
+  </main>
+  <footer>MADE WITH ✦ FOR A DAY THAT SHINES · DECEMBER 19, 2026</footer>
+
+  <div class="music-note" id="musicStatus"><span class="equalizer"><i></i><i></i><i></i></span><span id="musicLabel">Trying to start music…</span></div>
+  <div class="modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Photo preview"><div class="modal-card glass"><button class="close" id="closeModal" aria-label="Close">×</button><img id="modalPhoto" src="" alt="Expanded birthday photo" style="width:100%;max-height:70vh;object-fit:contain;border-radius:16px"></div></div>
+
+  <script>
+    // Countdown uses Philippine time (UTC+8).
+    const target = new Date('2026-12-19T07:00:00+08:00').getTime();
+    const pad = n => String(n).padStart(2,'0');
+    function tick(){
+      let diff = target - Date.now();
+      if(diff <= 0){
+        document.getElementById('countdown').innerHTML='<div class="timebox" style="grid-column:1/-1"><strong style="font-size:2rem">It's birthday time! 🎂</strong><span>Let the celebration begin</span></div>';
+        return;
+      }
+      const d=Math.floor(diff/86400000); diff%=86400000;
+      const h=Math.floor(diff/3600000); diff%=3600000;
+      const m=Math.floor(diff/60000); diff%=60000;
+      const s=Math.floor(diff/1000);
+      for(const [id,val] of Object.entries({days:d,hours:h,minutes:m,seconds:s})) document.getElementById(id).textContent=pad(val);
+    }
+    tick(); setInterval(tick,1000);
+
+    // Music: browsers commonly block audible autoplay. Try immediately, then retry on first visitor interaction.
+    const audio=document.getElementById('song'), musicToggle=document.getElementById('musicToggle');
+    const musicLabel=document.getElementById('musicLabel');
+    let musicStarted=false;
+    async function startMusic(){
+      try{await audio.play();musicStarted=true;musicToggle.textContent='♫ Music: On';musicLabel.textContent='Birthday soundtrack playing';}
+      catch(e){musicToggle.textContent='♫ Tap for music';musicLabel.textContent='Tap anywhere to start the music';}
+    }
+    startMusic();
+    const retry=()=>{if(!musicStarted)startMusic();};
+    ['pointerdown','touchstart','keydown'].forEach(ev=>window.addEventListener(ev,retry,{once:false,passive:true}));
+    musicToggle.addEventListener('click',async()=>{
+      if(audio.paused){await startMusic()}else{audio.pause();musicToggle.textContent='♫ Music: Off';musicLabel.textContent='Music paused';}
+    });
+    audio.addEventListener('play',()=>{musicStarted=true;musicToggle.textContent='♫ Music: On';musicLabel.textContent='Birthday soundtrack playing';});
+    audio.addEventListener('pause',()=>{musicToggle.textContent='♫ Music: Off';musicLabel.textContent='Music paused';});
+
+    // Twinkling star field
+    const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let stars=[];
+    function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);stars=Array.from({length:Math.min(180,Math.floor(innerWidth/5))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.5+.25,a:Math.random(),v:Math.random()*.012+.003}));}
+    function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);for(const s of stars){s.a+=s.v;if(s.a>1||s.a<.15)s.v*=-1;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(238,225,255,${Math.max(.15,s.a)})`;ctx.fill()}requestAnimationFrame(draw)}
+    addEventListener('resize',resize);resize();draw();
+
+    function confetti(){
+      const colors=['#d7b7ff','#ffbfe9','#ffe4a8','#8edcff','#fff'];
+      for(let i=0;i<90;i++){const el=document.createElement('i');el.className='confetti';el.style.left=Math.random()*100+'vw';el.style.background=colors[Math.floor(Math.random()*colors.length)];el.style.animationDuration=(2.4+Math.random()*2.4)+'s';el.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),5500)}
+    }
+    const surprises={
+      message:'Thank you for being part of my story. I hope we make another happy memory together on this special day. See you there! 💜',
+      fortune:'Your cosmic forecast: good company, big smiles, delicious food, and a day worth remembering. Your lucky star says: show up and shine! ✨'
+    };
+    document.querySelectorAll('[data-surprise]').forEach(btn=>btn.addEventListener('click',()=>{
+      const kind=btn.dataset.surprise,box=document.getElementById('surpriseContent');
+      if(kind==='confetti'){confetti();box.textContent='A little universe of celebration, just for you! 🎉';}
+      else box.textContent=surprises[kind];
+      box.classList.add('show');
+    }));
+    document.querySelectorAll('[data-rsvp]').forEach(btn=>btn.addEventListener('click',async()=>{
+      const msg=`${btn.dataset.rsvp} I'll see you at the birthday celebration on December 19, 2026 at 7:00 AM, Court of District 2, Gamu.`;
+      document.getElementById('rsvpMessage').textContent='Preparing your RSVP…';
+      if(navigator.share){try{await navigator.share({title:'Birthday RSVP',text:msg});document.getElementById('rsvpMessage').textContent='Thanks for responding! 💜';}catch(e){document.getElementById('rsvpMessage').textContent='RSVP ready to share. 💜';}}
+      else{try{await navigator.clipboard.writeText(msg);document.getElementById('rsvpMessage').textContent='RSVP copied! Send it to the celebrant. 💜';}catch(e){document.getElementById('rsvpMessage').textContent=msg;}}
+    }));
+    document.querySelectorAll('.photo').forEach(p=>p.addEventListener('click',()=>{document.getElementById('modalPhoto').src=p.dataset.photo;document.getElementById('photoModal').classList.add('open')}));
+    document.getElementById('closeModal').addEventListener('click',()=>document.getElementById('photoModal').classList.remove('open'));
+    document.getElementById('photoModal').addEventListener('click',e=>{if(e.target.id==='photoModal')e.currentTarget.classList.remove('open')});
+    document.getElementById('addCalendar').addEventListener('click',()=>{
+      const start='20261219T070000',end='20261219T110000';
+      const ics=`BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART;TZID=Asia/Manila:${start}\nDTEND;TZID=Asia/Manila:${end}\nSUMMARY:Birthday Celebration\nLOCATION:Court of District 2, Gamu, Isabela\nDESCRIPTION:You're invited to celebrate!\nEND:VEVENT\nEND:VCALENDAR`;
+      const blob=new Blob([ics],{type:'text/calendar'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='birthday-invitation.ics';a.click();URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
